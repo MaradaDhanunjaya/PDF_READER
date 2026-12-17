@@ -1,0 +1,25 @@
+# Maven build artifacts
+target/
+
+# Generated study notes (keep directory tracked via .gitkeep)
+output/*
+!output/.gitkeep
+
+# Sample/local test PDFs if any
+*.pdf
+!samples/*.pdf
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
